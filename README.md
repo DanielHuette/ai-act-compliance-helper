@@ -15,7 +15,7 @@ and English.
 [![Checks](https://github.com/DanielHuette/ai-act-compliance-helper/actions/workflows/checks.yml/badge.svg)](https://github.com/DanielHuette/ai-act-compliance-helper/actions/workflows/checks.yml)
 [![Build packages](https://github.com/DanielHuette/ai-act-compliance-helper/actions/workflows/packages.yml/badge.svg)](https://github.com/DanielHuette/ai-act-compliance-helper/actions/workflows/packages.yml)
 
-**Project page:** <https://konformitaetshelfer.speedofthespirit.dev/>, no sign-up, no
+**Project page:** <https://daniel-huette.repocity.io/ai-act/>, no sign-up, no
 installation, works on a phone.
 **On your own computer:** [ready-made packages for Windows, macOS and
 Linux](https://github.com/DanielHuette/ai-act-compliance-helper/releases).
@@ -116,7 +116,7 @@ exactly such cases from the classification.
 
 ### In the browser
 
-<https://konformitaetshelfer.speedofthespirit.dev/>: nothing to install. The page in `web/`
+<https://daniel-huette.repocity.io/ai-act/>: nothing to install. The page in `web/`
 consists of one HyperText Markup Language (HTML) file, its JavaScript modules, the question data,
 the measurement figures and one text catalogue per language. No sign-up, no server, your answers
 are not transmitted. The switch **DE | EN** in the top right corner changes the language;

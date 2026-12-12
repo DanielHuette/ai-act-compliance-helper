@@ -26,7 +26,7 @@ searchable by meaning; the **rule set** derives obligations from a risk class.
 
 **Context:** the quickest way | **Input:** the public web page | **Output:** the walkthrough in German or English
 
-<https://konformitaetshelfer.speedofthespirit.dev/>
+<https://daniel-huette.repocity.io/ai-act/>
 
 You answer questions about your system and get the classification with the exact place in the law.
 No sign-in, no account, no server: the page consists of `index.html`, its JavaScript modules, the

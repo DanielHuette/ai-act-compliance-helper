@@ -15,7 +15,7 @@ arbeitet auf Deutsch und auf Englisch.
 [![Prüfung](https://github.com/DanielHuette/ai-act-compliance-helper/actions/workflows/checks.yml/badge.svg)](https://github.com/DanielHuette/ai-act-compliance-helper/actions/workflows/checks.yml)
 [![Pakete](https://github.com/DanielHuette/ai-act-compliance-helper/actions/workflows/packages.yml/badge.svg)](https://github.com/DanielHuette/ai-act-compliance-helper/actions/workflows/packages.yml)
 
-**Projektseite:** <https://konformitaetshelfer.speedofthespirit.dev/>, ohne Anmeldung, ohne
+**Projektseite:** <https://daniel-huette.repocity.io/ai-act/>, ohne Anmeldung, ohne
 Installation, auch auf dem Handy.
 **Für den eigenen Rechner:** [fertige Pakete für Windows, macOS und
 Linux](https://github.com/DanielHuette/ai-act-compliance-helper/releases).
@@ -117,7 +117,7 @@ erzwungenes Nein warf nachweislich genau solche Fälle aus der Einstufung.
 
 ### Im Browser
 
-<https://konformitaetshelfer.speedofthespirit.dev/>: nichts zu installieren. Die Seite in
+<https://daniel-huette.repocity.io/ai-act/>: nichts zu installieren. Die Seite in
 `web/` besteht aus einer HTML-Datei (Hypertext Markup Language, die Auszeichnungssprache von
 Webseiten), ihren JavaScript-Modulen, den Fragedaten, den Messwerten und einem Textkatalog je
 Sprache. Keine Anmeldung, kein Server, keine Übertragung Ihrer Angaben. Der Schalter **DE | EN**

@@ -4,8 +4,8 @@
 > Regulation (EU) 2024/1689 on artificial intelligence, and names the exact provision the
 > classification rests on. No sign-up, no data transfer, in English and German.
 
-English version: https://konformitaetshelfer.speedofthespirit.dev/?lang=en
-Deutsche Fassung: https://konformitaetshelfer.speedofthespirit.dev/?lang=de
+English version: https://daniel-huette.repocity.io/ai-act/?lang=en
+Deutsche Fassung: https://daniel-huette.repocity.io/ai-act/?lang=de
 
 Operator: Daniel Hütte. Source code under the Apache License 2.0 on GitHub:
 https://github.com/DanielHuette/ai-act-compliance-helper

@@ -27,7 +27,7 @@ die Pflichten ab.
 
 **Kontext:** der schnellste Weg | **Eingabe:** die öffentliche Internetseite | **Ergebnis:** der Durchlauf auf Deutsch oder Englisch
 
-<https://konformitaetshelfer.speedofthespirit.dev/>
+<https://daniel-huette.repocity.io/ai-act/>
 
 Sie beantworten Fragen über Ihr System und bekommen die Einstufung mit der genauen Stelle im
 Gesetz. Keine Anmeldung, kein Konto, kein Server: die Seite besteht aus `index.html`, ihren
